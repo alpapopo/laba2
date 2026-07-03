@@ -5,15 +5,15 @@ function render(data, el) {
 
     el.innerHTML = "";
 
-    data.forEach((item, index) => {
+    data.forEach((item) => {
         const card = document.createElement("div");
         card.className = "card";
         card.innerHTML = `
-            <img src="./img/iphone-17-black-1-840x840.jpg" alt="">
-            <div class="title">${data[index].title}</div>
-            <div class="spec">${data[index].specs}</div>
-            <div class="price">${item.price}</div>
-            <div class="stock">В наличии: ${item.quantity} шт.</div>
+            <img src="./img/${item.image}" alt="${item.title}">
+            <div class="title">${item.title}</div>
+            <div class="specs">${item.specs}</div>
+            <div class="price">${item.price.toLocaleString("ru-RU")} ₽</div>
+            <div class="quantity">В наличии: ${item.quantity} шт.</div>
         `;
         el.append(card);
     });
@@ -23,6 +23,6 @@ render(products, gallery);
 
 viewToggle.addEventListener("click", (event) => {
     const view = event.target.dataset.view;
-    console.log(view);
+    if (!view) return;                       // клик мимо кнопки — игнорируем
     gallery.setAttribute("view", view);
 });

@@ -46,6 +46,32 @@ main {
     margin: 50px 0;
     max-width: 100%;
 }
+/* Режим "Список": карточки в один столбец, содержимое в строку */
+.gallery[view="list"] {
+    display: flex;
+    flex-flow: column;
+    gap: 15px;
+    width: 100%;
+}
+.gallery[view="list"] .card {
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    height: auto;
+    text-align: left;
+    width: 100%;
+}
+.gallery[view="list"] .card img {
+    height: 100px;
+}
+/* Режим "Таблица": более узкие компактные карточки */
+.gallery[view="table"] {
+    grid-template-columns: repeat(auto-fit, 180px);
+}
+.gallery[view="table"] .card {
+    height: 300px;
+    width: 180px;
+}
 .price {
     color: green;
     font: normal normal bold 24px/normal Arial, sans-serif;
