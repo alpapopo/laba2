@@ -1,0 +1,73 @@
+article {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+}
+aside {
+    width: 200px;
+}
+body {
+    background-color: silver;
+    display: flex;
+    flex-flow: column;
+    margin: 0;
+    min-height: 100vh;
+}
+footer {
+    background-color: dimgrey;
+}
+header, footer {
+    min-height: 50px;
+}
+header {
+    background-color: bisque;
+}
+main {
+    /* display: flex; */
+    /* flex: 1; */
+}
+.card {
+    background-color:aliceblue;
+    border: 1px solid gray;
+    border-radius: 10px;
+    box-sizing: border-box;
+    height: 350px;
+    padding: 10px;
+    text-align: center;
+    width: 250px;
+}
+.card img {
+    height: 125px;
+}
+.gallery {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, 250px);
+    margin: 50px 0;
+    max-width: 100%;
+}
+.price {
+    color: green;
+    font: normal normal bold 24px/normal Arial, sans-serif;
+}
+.quantity {
+    font: normal normal normal 14px/normal Arial, sans-serif;
+    margin: 10px 0;
+    text-align: left;
+}
+.specs {
+    font: normal normal normal 14px/normal Arial, sans-serif;
+    margin: 10px 0;
+}
+.title {
+    margin: 10px 0;
+    font: normal normal bold 16px/normal Arial, sans-serif;
+}
+.filterPanel {
+    background-color: white;
+    padding: 20px;
+}
+.filterPanel {
+    display: flex;
+    justify-content: space-between;
+}
